@@ -52,4 +52,4 @@ It was not submitted to the IHP26a shuttle because the final physical-verificati
 - VGA PMOD
 - VGA-compatible display
 
-## check hecmac.au/chip/ for the full writeup.
+## Check hecmac.au/chip/ for the full writeup.
