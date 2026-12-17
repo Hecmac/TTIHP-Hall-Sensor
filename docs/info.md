@@ -51,3 +51,5 @@ It was not submitted to the IHP26a shuttle because the final physical-verificati
 - Strong magnet
 - VGA PMOD
 - VGA-compatible display
+
+## check hecmac.au/chip/ for the full writeup.
